@@ -38,6 +38,8 @@ Codyssey AI Native 최종 프로젝트 [AI 외출톡](https://github.com/U-an74/
 
 인터넷이 안 되는 경우를 대비해 `index.html`을 더블클릭해도 그대로 동작합니다(글꼴만 시스템 글꼴로 바뀝니다).
 
+주소 : https://kente39.github.io/Ai-outing-talk-slides/
+
 ## 표기 원칙
 
 - 3번 화면 휴대폰 알림은 테스터 F님이 실제로 받은 메시지입니다.
